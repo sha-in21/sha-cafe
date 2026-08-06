@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="about">
+
+    <div class="about-content">
+
+        <div class="about-text">
+
+            <h1>Our Story – The Journey of Sha Cafe</h1>
+
+            <p>
+Every great café begins with a simple dream, and Sha Cafe started with a passion to create a place where people could slow down, connect, and enjoy the little moments of life.
+
+Sha Cafe was founded in 2024 with a small idea — to bring together the perfect blend of rich coffee, delicious food, and a warm atmosphere where every visitor feels at home. What started as a dream on a piece of paper slowly became a beautiful café filled with memories, conversations, and countless cups of happiness.
+
+            <p>
+The beginning was not easy. Building a café from scratch came with many challenges — finding the right location, creating a unique menu, managing limited resources, and earning the trust of our first customers. There were days filled with uncertainty, but our love for coffee and commitment to quality kept us moving forward.
+
+With dedication and the support of our customers, Sha Cafe grew step by step. We experimented with flavors, improved our recipes, and focused on creating not just a café, but an experience that people would remember.
+            </p>
+
+            <p>
+                Today, Sha Cafe represents passion, creativity, and the belief that every cup of coffee has a story behind it. From our first customer to every new visitor who walks through our doors, each person becomes a part of our journey.
+
+Our story is still being written, and we invite you to be a part of the next chapter — one cup, one conversation, and one memory at a time.
+            </p>
+
+        </div>
+
+        <div class="about-video">
+
+            <video autoplay muted loop playsinline>
+                <source src="{% static 'videos/coffee.mp4' %}" type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="quote">
+
+    <h2>"Where every sip feels like home."</h2>
+
+    <p>☕ Sha Cafe</p>
+
+</section>
+
+{% endblock %}

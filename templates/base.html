@@ -1,0 +1,59 @@
+{% load static %}
+{% url 'home' as home_url %}
+{% url 'menu' as menu_url %}
+{% url 'about' as about_url %}
+{% url 'order' as order_url %}
+{% url 'gallery' as gallery_url %}
+{% url 'contact' as contact_url %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHA CAFE</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<div class="top-bar">
+    ☕ Freshly Brewed Coffee | 📶 Free Wi-Fi | 🕗 Open: 6:00 PM - 10:00 PM
+</div>
+
+<header>
+
+    <div class="logo">
+        <img src="{% static 'images/logo.png' %}" alt="Sha Cafe Logo">
+        <h1>Sha Cafe</h1>
+    </div>
+
+    <nav>
+
+    <a href="{{ home_url }}" class="{% if request.path == home_url %}active{% endif %}">Home</a>
+
+    <a href="{{ menu_url }}" class="{% if request.path == menu_url %}active{% endif %}">Menu</a>
+
+    <a href="{{ about_url }}" class="{% if request.path == about_url %}active{% endif %}">About</a>
+
+    <a href="{{ order_url }}" class="{% if request.path == order_url %}active{% endif %}">Order</a>
+
+    <a href="{{ gallery_url }}" class="{% if request.path == gallery_url %}active{% endif %}">Gallery</a>
+
+    <a href="{{ contact_url }}" class="{% if request.path == contact_url %}active{% endif %}">Contact</a>
+
+    </nav>
+
+</header>
+
+<div class="container">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<footer>
+    <p>Copyrights &copy; 2026 Sha Cafe. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

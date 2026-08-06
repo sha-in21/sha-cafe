@@ -1,0 +1,121 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Welcome to Sha Cafe</h1>
+
+        <p>
+            Brewed with Passion. Served with Happiness.
+            Experience freshly brewed coffee, delicious food,
+            and unforgettable moments in a cozy atmosphere.
+        </p>
+
+        <a href="/menu/" class="btn">Explore Menu</a>
+
+    </div>
+
+</section>
+
+<section class="best-sellers">
+
+    <h2>Our Best Sellers</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="{% static 'images/cappuccino.jpg' %}" alt="">
+            <h3>Cappuccino</h3>
+            <p>₹149</p>
+            <a href="/order/" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/chicken_cheese_burger.jpg' %}" alt="">
+            <h3>Chicken Cheese Burger</h3>
+            <p>₹219</p>
+            <a href="/order/" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/chocolate_cake.jpg' %}" alt="">
+            <h3>Chocolate Cake</h3>
+            <p>₹189</p>
+            <a href="/order/" class="btn">Order Now</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="why-us">
+
+    <h2>Why Choose Sha Cafe?</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>☕ Premium Coffee</h3>
+            <p>Freshly brewed coffee made from quality beans.</p>
+        </div>
+
+        <div class="feature">
+            <h3>🍰 Fresh Desserts</h3>
+            <p>Delicious cakes and pastries prepared every day.</p>
+        </div>
+
+        <div class="feature">
+            <h3>📶 Free Wi-Fi</h3>
+            <p>Relax, study, or work while enjoying your favorite coffee.</p>
+        </div>
+
+        <div class="feature">
+            <h3>❤️ Cozy Ambience</h3>
+            <p>A warm and welcoming space for friends and families.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about-preview">
+
+    <div class="about-image">
+        <img src="{% static 'images/cafe.jpg' %}" alt="Sha Cafe">
+    </div>
+
+    <div class="about-info">
+        <h2>About Sha Cafe</h2>
+
+        <p>
+            At Sha Cafe, every cup is brewed with passion and every meal is
+            served with care. We offer a cozy atmosphere where friends,
+            families, and coffee lovers can relax and enjoy quality food and beverages.
+        </p>
+
+        <a href="/about/" class="btn">Read More</a>
+    </div>
+
+</section>
+
+<section class="gallery">
+
+    <h2>Gallery</h2>
+    <p>Every Picture Tells a Story, Every Cup Creates a Memory.</p>
+
+    <div class="gallery-images">
+
+        <img src="{% static 'images/gallery1.jpg' %}" alt="Coffee">
+        <img src="{% static 'images/gallery2.jpg' %}" alt="Burger">
+        <img src="{% static 'images/gallery3.jpg' %}" alt="Dessert">
+        <img src="{% static 'images/gallery4.jpg' %}" alt="Cafe">
+
+    </div>
+
+</section>
+
+{% endblock %}

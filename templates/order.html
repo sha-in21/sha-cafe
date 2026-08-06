@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="order">
+
+    <h1>Place Your Order</h1>
+    <p>Freshly Prepared, Just for You!</p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label for="name">Customer Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+
+        <label for="item">Select Menu Item</label>
+        <select name="item" id="item" {% if selected_item %}disabled{% endif %}> {% if selected_item %}<input type="hidden" name="item" value="{{ selected_item }}">{% endif %}
+            <option value="americano" {% if selected_item == "americano" %}selected{% endif %}>Americano</option>
+            <option value="flat_white" {% if selected_item == "flat_white" %}selected{% endif %}>Flat White</option>
+            <option value="margherita_pizza" {% if selected_item == "margherita_pizza" %}selected{% endif %}>Margherita Pizza</option>
+            <option value="Blueberry_Smoothie" {% if selected_item == "Blueberry_Smoothie" %}selected{% endif %}>Blueberry Smoothie</option>
+            <option value="French-Fries" {% if selected_item == "French-Fries" %}selected{% endif %}>French Fries</option>
+            <option value="mocha" {% if selected_item == "mocha" %}selected{% endif %}>Mocha</option>
+            <option value="Blueberry-Muffin-Cake" {% if selected_item == "Blueberry-Muffin-Cake" %}selected{% endif %}>Blueberry Muffin Cake</option>
+            <option value="orange_juice" {% if selected_item == "orange_juice" %}selected{% endif %}>Orange Juice</option>
+            <option value="red_sauce_pasta" {% if selected_item == "red_sauce_pasta" %}selected{% endif %}>Red Sauce Pasta</option>
+            <option value="cappuccino" {% if selected_item == "cappuccino" %}selected{% endif %}>Cappuccino</option>
+            <option value="cheesecake" {% if selected_item == "cheesecake" %}selected{% endif %}>Cheesecake</option>
+            <option value="chicken_alfredo" {% if selected_item == "chicken_alfredo" %}selected{% endif %}>Chicken Alfredo</option>
+            <option value="Triple-chocolate-brownie" {% if selected_item == "Triple-chocolate-brownie" %}selected{% endif %}>Triple Chocolate Brownie</option>
+            <option value="veg_cheese_burger" {% if selected_item == "veg_cheese_burger" %}selected{% endif %}>Veg Cheese Burger</option>
+            <option value="garlic-bread" {% if selected_item == "garlic-bread" %}selected{% endif %}>Garlic Bread</option>
+            <option value="veg_pizza" {% if selected_item == "veg_pizza" %}selected{% endif %}>Veg Pizza</option>
+            <option value="grilled_cheese_sandwiches" {% if selected_item == "grilled_cheese_sandwiches" %}selected{% endif %}>Grilled Cheese Sandwich</option>
+            <option value="Veg_sandwich" {% if selected_item == "Veg_sandwich" %}selected{% endif %}>Veg Sandwich</option>
+            <option value="chicken_cheese_burger" {% if selected_item == "chicken_cheese_burger" %}selected{% endif %}>Chicken Cheese Burger</option>
+            <option value="chicken_pizza" {% if selected_item == "chicken_pizza" %}selected{% endif %}>Chicken Pizza</option>
+            <option value="chicken_sandwich" {% if selected_item == "chicken_sandwich" %}selected{% endif %}>Chicken Sandwich</option>
+            <option value="Chicken-Nuggets" {% if selected_item == "Chicken-Nuggets" %}selected{% endif %}>Chicken Nuggets</option>
+            <option value="chocolate_cake" {% if selected_item == "chocolate_cake" %}selected{% endif %}>Chocolate Cake</option>
+            <option value="Chocolate_MilkShake" {% if selected_item == "Chocolate_MilkShake" %}selected{% endif %}>Chocolate Milkshake</option>
+            <option value="Chocolate-Almond-Croissants" {% if selected_item == "Chocolate-Almond-Croissants" %}selected{% endif %}>Chocolate Almond Croissants</option>
+            <option value="Cold_Coffee" {% if selected_item == "Cold_Coffee" %}selected{% endif %}>Cold Coffee</option>
+            <option value="espresso" {% if selected_item == "espresso" %}selected{% endif %}>Espresso</option>
+            <option value="iced_americano" {% if selected_item == "iced_americano" %}selected{% endif %}>Iced Americano</option>
+            <option value="Iced_Cappuccino" {% if selected_item == "Iced_Cappuccino" %}selected{% endif %}>Iced Cappuccino</option>
+            <option value="iced_mocha" {% if selected_item == "iced_mocha" %}selected{% endif %}>Iced Mocha</option>
+            <option value="Iced_Latte" {% if selected_item == "Iced_Latte" %}selected{% endif %}>Iced Latte</option>
+            <option value="latte" {% if selected_item == "latte" %}selected{% endif %}>Latte</option>
+            <option value="Watermelon_Juice" {% if selected_item == "Watermelon_Juice" %}selected{% endif %}>Watermelon Juice</option>
+            <option value="white-sauce-pasta" {% if selected_item == "white-sauce-pasta" %}selected{% endif %}>White Sauce Pasta</option>
+            <option value="mango_smoothie" {% if selected_item == "mango_smoothie" %}selected{% endif %}>Mango Smoothie</option>
+
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" value="1" min="1">
+
+        <label>Order Type</label>
+
+        <div class="radio-group">
+            <label>
+                <input type="radio" name="type" checked>
+                Dine In
+            </label>
+
+            <label>
+                <input type="radio" name="type">
+                Takeaway
+            </label>
+        </div>
+
+        <label for="notes">Special Instructions</label>
+        <textarea id="notes" rows="5" placeholder="Anything you'd like us to know?"></textarea>
+
+        <button type="submit" class="btn">
+            Place Order
+        </button>
+
+    </form>
+
+</section>
+
+{% endblock %}

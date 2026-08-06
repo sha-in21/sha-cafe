@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="gallery">
+
+    <h1>Our Gallery</h1>
+    <p>Every Cup, Every Bite, Every Moment.</p>
+
+    <div class="gallery-grid">
+
+        <img src="{% static 'images/espresso.jpg' %}" alt="Espresso">
+        <img src="{% static 'images/cappuccino.jpg' %}" alt="Cappuccino">
+        <img src="{% static 'images/latte.jpg' %}" alt="Latte">
+
+        <img src="{% static 'images/chicken_pizza.jpg' %}" alt="Pizza">
+        <img src="{% static 'images/veg_cheese_burger.jpg' %}" alt="Burger">
+        <img src="{% static 'images/white-sauce-pasta.jpg' %}" alt="Pasta">
+
+        <img src="{% static 'images/chocolate_cake.jpg' %}" alt="Cake">
+        <img src="{% static 'images/cheesecake.jpg' %}" alt="Cheesecake">
+        <img src="{% static 'images/Chocolate_MilkShake.jpg' %}" alt="Milkshake">
+
+    </div>
+
+</section>
+
+{% endblock %}
